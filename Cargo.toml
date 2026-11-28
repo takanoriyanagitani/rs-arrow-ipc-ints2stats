@@ -3,7 +3,15 @@ name = "rs-arrow-ipc-ints2stats"
 version = "0.1.0"
 edition = "2024"
 
+description = "Prints the stats of the arrays of ints."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-arrow-ipc-ints2stats"
+documentation = "https://docs.rs/rs-arrow-ipc-ints2stats/latest"
+keywords = ["arrow", "ipc", "stat", "integer", "wasi"]
+
 exclude = [
+  "arrow-ipc-ints2stats.wasm",
+  "in.arrow.ipc.stream.dat",
 ]
 
 [lints.rust]
